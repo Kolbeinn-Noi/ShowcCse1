@@ -13,7 +13,6 @@ function App() {
   const {level, isCharging} = useBatteryStatus();
   const deviceOS = useDeviceOS();
   const [inputValue, setInputValue] = useInputValue('');
-  const [theme, toggletheme] = useToggle('light', ['light', 'dark']);
   const clipboard = useClipboard();
 
   const add = () => {
